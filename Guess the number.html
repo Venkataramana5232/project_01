@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess My Number Game</title>
+                <link rel="stylesheet" href="random.css">
+</head>
+<body>
+    <div class="container">
+        <!-- <header> -->
+            <h2>Guess My Number!</h2>
+            <p class="chandra">(Between 1 and 20)</p>
+            <div class="kanth">
+            <button id="againButton">Again!</button></div>
+        <!-- </header> -->
+
+        <section class="game-section">
+            <div class="number-box">
+                <span id="mysteryNumber">?</span>
+            </div>
+            <div class="controls">
+                <input type="number" id="guessInput" placeholder="Enter guess here">
+                <button id="checkButton">Check!</button>
+            </div>
+        </section>
+       <div class="chandu">
+        <p class="message" id="message">Start guessing...</p>
+        <div class="status">
+            <p>Score: <span id="score">20</span></p>
+            <p>Highscore: <span id="highscore">0</span></p>
+        </div>
+        </div>
+    </div>
+
+    <script src="guess.js"></script>
+</body>
+</html>
